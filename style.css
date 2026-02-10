@@ -1,0 +1,141 @@
+ #x {
+     margin: -80px;
+     padding-left: 80px;
+ }
+
+ #y {
+     font-family: Georgia, 'Times New Roman', Times, serif;
+     background-color: rgb(255, 255, 255);
+     padding: 20px;
+     margin: -10px;
+     margin-left: 225px;
+ }
+
+ ul {
+     list-style-type: none;
+     display: flex;
+     justify-content: end;
+     gap: 20px;
+ }
+
+ a {
+     text-decoration: none;
+     color: rgb(2, 2, 2);
+ }
+
+ li a:hover {
+     color: orangered;
+ }
+
+ #c {
+     padding-top: 10%;
+     padding-left: 5%;
+     background-color: rgb(35, 35, 35);
+     height: 600px;
+     width: 1430px;
+     margin-top: 87px;
+ }
+
+ h1 {
+     margin: 0px;
+     color: orangered;
+     font-size: 70px;
+ }
+
+ p {
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     color: white;
+ }
+
+
+ span {
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     color: orangered;
+ }
+
+ #v {
+     padding-right: 180px;
+ }
+
+
+ #countries {
+     justify-content: center;
+     background-color: white;
+ }
+
+ .box button:hover{
+    color: black;
+    cursor: pointer;
+
+ }
+
+ #k {
+     background-color: rgb(35, 35, 35);
+     padding-top: 5%;
+     padding-bottom: 5%;
+     height: 500px;
+
+ }
+
+ #i {
+     padding-left: 10px;
+     border-radius: 500px;
+ }
+
+ #q {
+     padding-top: 4%;
+     text-align: center;
+     text-decoration: underline orangered 3px;
+ }
+.box img{
+    border-radius: 100px;
+}
+
+
+#p{
+    display: flex;
+    text-align: center;
+    padding-left: 12%;
+    gap: 30px;
+}
+
+#su{
+    background-color: orangered;
+    height: 300px;
+}
+
+#su h1{
+    padding-top: 60px;
+    color: white;
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+#z button{
+    background-color:rgb(254, 156, 36);
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    border-radius: px;
+    margin-left: 700px;
+    padding: 10px;
+}
+
+#io{
+    background-color:rgb(35, 35, 35) ;
+    color: white;
+    margin-top: -10px;
+    padding: 30px;
+}
+#yy{
+    display: flex;
+    padding-right: 535px;
+}
+
+#yy,li,a:hover{
+    color: white;
+
+}
+#n{
+    color: white;
+}
